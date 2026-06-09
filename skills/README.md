@@ -24,3 +24,7 @@ Example output:
 
 **Repo:** https://github.com/request/request
 ```
+
+## [skill-overwrite-protection](skill-overwrite-protection/SKILL.md)
+
+Halt and prompt before a skill install would overwrite an existing skill of the same name.
